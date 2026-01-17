@@ -1,0 +1,95 @@
+/* style.css */
+:root {
+    --primary: #2ecc71;
+    --dark-green: #219150;
+    --orange: #e67e22;
+    --text: #2c3e50;
+    --light-bg: #f8f9fa;
+}
+
+body {
+    font-family: 'Kanit', sans-serif;
+    color: var(--text);
+    background-color: var(--light-bg);
+}
+
+/* Navbar */
+.navbar {
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.navbar-brand {
+    font-weight: 700;
+    color: var(--dark-green) !important;
+}
+.cart-badge {
+    position: relative;
+}
+.badge-count {
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    background-color: var(--orange);
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 0.7rem;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('img/ppd1.png');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 100px 0;
+    margin-bottom: 30px;
+}
+
+/* Product Card */
+.product-card {
+    border: none;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: 0.3s;
+    height: 100%;
+}
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+.product-img {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+.card-body {
+    padding: 1.5rem;
+}
+.price {
+    font-size: 1.2rem;
+    color: var(--orange);
+    font-weight: 700;
+}
+.btn-add {
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 8px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+.btn-add:hover {
+    background-color: var(--dark-green);
+}
+
+/* Cart Page */
+.cart-summary {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
